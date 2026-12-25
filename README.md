@@ -1,5 +1,3 @@
-Color Boost
-
 A Windows program that makes comics look better on the Kindle Colorsoft. It boosts color, sharpens the art, fills the screen, and saves files ready for Send to Kindle.
 
 Features
