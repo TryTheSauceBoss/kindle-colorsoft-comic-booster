@@ -1,23 +1,46 @@
 Color Boost
 
 A Windows program that makes comics look better on the Kindle Colorsoft. It boosts color, sharpens the art, fills the screen, and saves files ready for Send to Kindle.
+
 Features
 
-Color, Crispness and Contrast sliders with a before/after preview you can zoom
-Fills the screen: trims blank edges and fits pages to the Colorsoft's 1272 × 1696 display
-Splits double pages into two full-size pages
-Black between panels: turns the white page behind panels black, and leaves speech bubbles, captions and white art alone
-Batch conversion for whole folders, skipping comics already done with the same settings
-Author box to set the author on every comic at once
-Sorted output: `Boosted comics\Author\Comic title\`
-Stays under 200 MB a file, the Send to Kindle limit, by compressing only when needed
-Right-to-left mode for manga, and light and dark themes
-Your original files are never changed.
+Picture
 
-Formats
-Reads	Writes
-CBZ, CBR, CB7, ZIP, RAR, 7Z, EPUB	EPUB, PDF
+Color, Crispness and Contrast sliders
+Fills the Colorsoft screen: trims blank edges, then stretches evenly
+Splits double pages into two full-size pages
+Black between panels, with speech bubbles and white art left alone (can be turned off)
+Black background on odd-shaped pages
+
+Files
+
+Reads CBZ, CBR, CB7, ZIP, RAR, 7Z and EPUB
+Saves as EPUB or PDF
+Keeps every file under 200 MB for Send to Kindle, compressing only when needed
+Never changes your originals
+
 DRM-protected books aren't supported, and PDFs can't be used as input.
+
+Batch and organizing
+
+Add files, whole folders, or drag and drop
+Author box that sets the author on every comic at once
+Sorts into Boosted comics\Author\Comic title\
+Skips comics already done, and redoes them if you change a setting
+Stop anytime and carry on later, with a time estimate
+Lists any failures in problems.txt
+
+Preview and app
+
+Before/after preview with click to zoom
+Flip through pages, with each half of a double page shown on its own
+Test book: one page at several color levels to compare on your Kindle
+Manga mode (right to left)
+Optional "(Boosted)" in titles
+Dark and light mode
+Remembers your settings
+One file, nothing to install
+
 Install
 Download `ColorBoost.zip` from the latest release.
 Unzip it anywhere and open `ColorBoost.exe`. There is nothing to install.
